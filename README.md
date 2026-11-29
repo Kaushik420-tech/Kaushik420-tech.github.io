@@ -5,16 +5,18 @@ A responsive, single-page developer portfolio generated from the public data of
 
 ## Run it
 
-Just open `index.html` in a browser. There is no build step, package install, or server required.
+**Live site:** <https://kaushik420-tech.github.io/>
 
-Optional local server (recommended for clipboard support):
+**Local preview (one click on Windows):** double-click `preview.bat`. It starts a
+local server and opens <http://localhost:8000> in your browser. Press `Ctrl+C` in the
+terminal window to stop it. Requires Node.js (no packages to install).
 
-```powershell
-cd Kaushik420-tech.github.io
-python -m http.server 8000
-```
+**Other options:**
 
-Then visit <http://localhost:8000>.
+- Double-click `index.html` to open it directly with `file://` — works too, but the live GitHub refresh may be blocked by the browser.
+- Or run `node serve.js` manually and visit <http://localhost:8000>.
+
+There is no build step or dependency install.
 
 ## What's inside
 
@@ -24,6 +26,8 @@ Then visit <http://localhost:8000>.
 | `styles.css` | All styling, responsive layout and animations |
 | `data.js` | Snapshot of the GitHub profile, 15 public repos, skills and timeline |
 | `app.js` | Rendering, filters, mobile menu, copy-email, live GitHub refresh |
+| `serve.js` | Tiny zero-dependency local static server |
+| `preview.bat` | Windows one-click launcher for the local server |
 
 ## Data behaviour
 
